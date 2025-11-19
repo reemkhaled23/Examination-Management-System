@@ -1,0 +1,121 @@
+Topic_ID,Topic,Course_ID
+1,BPMN Fundamentals,C001
+2,Process Optimization,C001
+3,Workflow Automation,C001
+4,Process Simulation,C001
+5,Stakeholder Interviews,C002
+6,Use Case Development,C002
+7,Functional vs Non-Functional Requirements,C002
+8,Requirement Validation,C002
+9,Data Collection Strategies,C003
+10,Statistical Analysis,C003
+11,Business Intelligence Tools,C003
+12,Decision Trees,C003
+13,Scrum Framework,C004
+14,Sprint Planning,C004
+15,Kanban Boards,C004
+16,Agile Retrospectives,C004
+17,Supervised Learning,C005
+18,Unsupervised Learning,C005
+19,Feature Engineering,C005
+20,Model Evaluation Metrics,C005
+21,Neural Network Architectures,C006
+22,CNNs and RNNs,C006
+23,Backpropagation,C006
+24,Transfer Learning,C006
+25,Perceptron Model,C007
+26,Activation Functions,C007
+27,Loss Functions,C007
+28,Gradient Descent,C007
+29,Model Serialization,C008
+30,REST API Deployment,C008
+31,Docker for ML Models,C008
+32,Monitoring Deployed Models,C008
+33,Timeline Editing,C009
+34,Transitions and Effects,C009
+35,Color Correction,C009
+36,Audio Syncing,C009
+37,Keyframe Animation,C010
+38,Text Motion Effects,C010
+39,2D/3D Layers,C010
+40,Compositing Techniques,C010
+41,Equalization (EQ),C011
+42,Compression,C011
+43,Reverb and Delay,C011
+44,Mastering Techniques,C011
+45,LUTs Usage,C012
+46,Color Balance,C012
+47,Saturation and Contrast,C012
+48,Scene Matching,C012
+49,Firewalls,C013
+50,IDS/IPS Systems,C013
+51,VPN Security,C013
+52,Network Vulnerability Assessment,C013
+53,Penetration Testing,C014
+54,Vulnerability Scanning,C014
+55,Social Engineering,C014
+56,Post-Exploitation,C014
+57,Incident Handling Process,C015
+58,Root Cause Analysis,C015
+59,Forensics Basics,C015
+60,Post-Incident Reporting,C015
+61,CIA Triad,C016
+62,Access Control,C016
+63,Authentication Protocols,C016
+64,Encryption Basics,C016
+65,NumPy Arrays,C017
+66,Pandas DataFrames,C017
+67,Data Visualization,C017
+68,Statistical Analysis,C017
+69,Indexing and Slicing,C018
+70,Aggregation Functions,C018
+71,Broadcasting,C018
+72,Data Cleaning with Pandas,C018
+73,Handling Missing Data,C019
+74,Outlier Detection,C019
+75,Data Normalization,C019
+76,Data Transformation,C019
+77,Descriptive Statistics,C020
+78,Correlation Analysis,C020
+79,Data Visualization,C020
+80,Hypothesis Testing,C020
+81,Data Modeling,C021
+82,DAX Functions,C021
+83,Interactive Dashboards,C021
+84,Power Query Editor,C021
+85,Data Connection,C022
+86,Calculated Fields,C022
+87,Dashboard Creation,C022
+88,Storytelling with Tableau,C022
+89,Narrative Design,C023
+90,Visualization Principles,C023
+91,Data Contextualization,C023
+92,Audience Engagement,C023
+93,KPI Selection,C024
+94,Layout and Usability,C024
+95,Color Theory in Dashboards,C024
+96,Performance Optimization,C024
+97,Version Control Integration,C025
+98,Build Automation,C025
+99,Continuous Deployment,C025
+100,Pipeline Monitoring,C025
+101,Containerization Concepts,C026
+102,Dockerfile Creation,C026
+103,Image Management,C026
+104,Docker Compose,C026
+105,Pod and Deployment Basics,C027
+106,Service Discovery,C027
+107,Scaling Applications,C027
+108,Helm Charts,C027
+109,Repository Management,C028
+110,Branching Strategies,C028
+111,Merging and Rebasing,C028
+112,Git Workflow,C028
+113,Keyword Research,C029
+114,On-Page Optimization,C029
+115,Backlink Strategies,C029
+116,SEO Analytics,C029
+117,Campaign Setup,C030
+118,Ad Targeting,C030
+119,Bid Strategies,C030
+120,Performance Analysis,C030

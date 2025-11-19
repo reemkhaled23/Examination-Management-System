@@ -1,0 +1,2461 @@
+Model_Answer_ID,model Answer
+13,The primary purpose is teach practical skills relevant to the course topic
+22,industry-standard tools for the field
+34,best-practice techniques relevant to the course
+44,practical challenges common in the field
+51,domain-specific data types
+63,standard file formats for the domain
+71,domain-specific metrics
+81,common frameworks for the field
+92,identify scope and requirements
+102,relevant standards or protocols
+112,FALSE
+122,FALSE
+132,FALSE
+142,FALSE
+152,FALSE
+162,The primary purpose is teach practical skills relevant to the course topic
+174,industry-standard tools for the field
+182,best-practice techniques relevant to the course
+191,practical challenges common in the field
+203,domain-specific data types
+212,standard file formats for the domain
+221,domain-specific metrics
+232,common frameworks for the field
+243,define user needs and wireframes
+253,relevant standards or protocols
+261,TRUE
+272,FALSE
+282,FALSE
+292,FALSE
+302,FALSE
+312,The primary purpose is store and process large-scale datasets
+322,industry-standard tools for the field
+332,data cleaning and normalization
+344,overfitting or poor data quality
+351,tabular data
+364,CSV or SQL dump
+372,domain-specific metrics
+381,common frameworks for the field
+392,collect and clean relevant data
+401,relevant standards or protocols
+412,FALSE
+422,FALSE
+431,TRUE
+442,FALSE
+452,FALSE
+464,The primary purpose is teach practical skills relevant to the course topic
+472,industry-standard tools for the field
+483,best-practice techniques relevant to the course
+493,practical challenges common in the field
+501,domain-specific data types
+512,standard file formats for the domain
+523,domain-specific metrics
+533,common frameworks for the field
+544,identify scope and requirements
+553,relevant standards or protocols
+562,FALSE
+572,FALSE
+582,FALSE
+592,FALSE
+602,FALSE
+611,The primary purpose is build models that make predictions from data
+621,TensorFlow or PyTorch
+632,feature engineering or regularization
+641,overfitting or poor data quality
+654,domain-specific data types
+662,standard file formats for the domain
+673,domain-specific metrics
+684,common frameworks for the field
+691,identify scope and requirements
+704,relevant standards or protocols
+712,FALSE
+722,FALSE
+732,FALSE
+742,FALSE
+752,FALSE
+761,The primary purpose is build models that make predictions from data
+773,TensorFlow or PyTorch
+784,feature engineering or regularization
+794,practical challenges common in the field
+804,domain-specific data types
+811,standard file formats for the domain
+824,domain-specific metrics
+831,common frameworks for the field
+842,identify scope and requirements
+854,relevant standards or protocols
+862,FALSE
+872,FALSE
+882,FALSE
+892,FALSE
+902,FALSE
+914,The primary purpose is build models that make predictions from data
+923,TensorFlow or PyTorch
+931,best-practice techniques relevant to the course
+943,keeping systems updated and secure
+953,packet and traffic logs
+963,standard file formats for the domain
+971,domain-specific metrics
+984,common frameworks for the field
+992,identify scope and requirements
+1003,HTTPS or TLS
+1012,FALSE
+1022,FALSE
+1032,FALSE
+1042,FALSE
+1051,TRUE
+1061,The primary purpose is build models that make predictions from data
+1071,TensorFlow or PyTorch
+1081,best-practice techniques relevant to the course
+1092,practical challenges common in the field
+1103,domain-specific data types
+1113,standard file formats for the domain
+1124,domain-specific metrics
+1132,common frameworks for the field
+1141,identify scope and requirements
+1153,relevant standards or protocols
+1162,FALSE
+1172,FALSE
+1182,FALSE
+1192,FALSE
+1202,FALSE
+1211,The primary purpose is create and refine visual or audio media
+1221,Adobe Premiere Pro
+1233,color correction or noise reduction
+1242,managing file sizes and formats
+1253,multimedia files
+1262,MP4
+1274,domain-specific metrics
+1282,common frameworks for the field
+1292,identify scope and requirements
+1303,relevant standards or protocols
+1312,FALSE
+1322,FALSE
+1332,FALSE
+1342,FALSE
+1352,FALSE
+1362,The primary purpose is create and refine visual or audio media
+1371,Adobe Premiere Pro
+1384,best-practice techniques relevant to the course
+1391,practical challenges common in the field
+1401,multimedia files
+1412,standard file formats for the domain
+1422,domain-specific metrics
+1434,common frameworks for the field
+1443,identify scope and requirements
+1451,relevant standards or protocols
+1461,TRUE
+1472,FALSE
+1482,FALSE
+1492,FALSE
+1502,FALSE
+1514,The primary purpose is create and refine visual or audio media
+1523,Audacity or Adobe Audition
+1534,color correction or noise reduction
+1544,managing file sizes and formats
+1551,domain-specific data types
+1562,WAV or MP3
+1574,domain-specific metrics
+1583,common frameworks for the field
+1591,identify scope and requirements
+1603,relevant standards or protocols
+1612,FALSE
+1622,FALSE
+1632,FALSE
+1642,FALSE
+1652,FALSE
+1661,The primary purpose is create and refine visual or audio media
+1674,industry-standard tools for the field
+1684,color correction or noise reduction
+1691,practical challenges common in the field
+1703,domain-specific data types
+1711,PNG or OBJ
+1721,domain-specific metrics
+1731,common frameworks for the field
+1742,identify scope and requirements
+1754,relevant standards or protocols
+1762,FALSE
+1772,FALSE
+1782,FALSE
+1792,FALSE
+1802,FALSE
+1811,The primary purpose is protect and manage network communications
+1822,Wireshark or Nmap
+1833,patching and vulnerability scanning
+1841,keeping systems updated and secure
+1851,packet and traffic logs
+1862,standard file formats for the domain
+1871,domain-specific metrics
+1882,common frameworks for the field
+1894,perform a risk assessment
+1903,HTTPS or TLS
+1912,FALSE
+1922,FALSE
+1932,FALSE
+1942,FALSE
+1951,TRUE
+1964,The primary purpose is identify and mitigate security risks
+1971,industry-standard tools for the field
+1984,patching and vulnerability scanning
+1991,practical challenges common in the field
+2004,domain-specific data types
+2014,standard file formats for the domain
+2022,domain-specific metrics
+2032,common frameworks for the field
+2042,identify scope and requirements
+2054,relevant standards or protocols
+2062,FALSE
+2072,FALSE
+2082,FALSE
+2092,FALSE
+2101,TRUE
+2112,The primary purpose is identify and mitigate security risks
+2124,industry-standard tools for the field
+2134,best-practice techniques relevant to the course
+2142,practical challenges common in the field
+2153,domain-specific data types
+2162,standard file formats for the domain
+2174,domain-specific metrics
+2183,common frameworks for the field
+2191,identify scope and requirements
+2202,relevant standards or protocols
+2212,FALSE
+2222,FALSE
+2232,FALSE
+2242,FALSE
+2251,TRUE
+2264,The primary purpose is identify and mitigate security risks
+2271,Wireshark or Nmap
+2282,patching and vulnerability scanning
+2293,keeping systems updated and secure
+2304,domain-specific data types
+2311,standard file formats for the domain
+2323,domain-specific metrics
+2332,common frameworks for the field
+2343,perform a risk assessment
+2352,HTTPS or TLS
+2362,FALSE
+2372,FALSE
+2382,FALSE
+2392,FALSE
+2401,TRUE
+2413,The primary purpose is write and maintain software code
+2424,Python with Pandas
+2433,data cleaning and normalization
+2441,overfitting or poor data quality
+2454,tabular data
+2461,CSV or SQL dump
+2473,domain-specific metrics
+2481,Scikit-learn or TensorFlow
+2491,collect and clean relevant data
+2502,relevant standards or protocols
+2512,FALSE
+2521,TRUE
+2531,TRUE
+2542,FALSE
+2552,FALSE
+2564,The primary purpose is teach practical skills relevant to the course topic
+2573,Python with Pandas
+2584,best-practice techniques relevant to the course
+2591,practical challenges common in the field
+2603,domain-specific data types
+2614,standard file formats for the domain
+2623,domain-specific metrics
+2633,common frameworks for the field
+2644,identify scope and requirements
+2651,relevant standards or protocols
+2662,FALSE
+2672,FALSE
+2682,FALSE
+2692,FALSE
+2702,FALSE
+2713,The primary purpose is store and process large-scale datasets
+2722,industry-standard tools for the field
+2734,data cleaning and normalization
+2741,overfitting or poor data quality
+2751,tabular data
+2764,CSV or SQL dump
+2773,domain-specific metrics
+2782,common frameworks for the field
+2793,collect and clean relevant data
+2804,relevant standards or protocols
+2812,FALSE
+2822,FALSE
+2831,TRUE
+2842,FALSE
+2852,FALSE
+2863,The primary purpose is store and process large-scale datasets
+2872,industry-standard tools for the field
+2881,data cleaning and normalization
+2891,overfitting or poor data quality
+2903,tabular data
+2914,CSV or SQL dump
+2921,domain-specific metrics
+2931,common frameworks for the field
+2941,collect and clean relevant data
+2954,relevant standards or protocols
+2962,FALSE
+2972,FALSE
+2981,TRUE
+2992,FALSE
+3002,FALSE
+3014,The primary purpose is visualize and report data insights
+3024,Power BI Desktop
+3033,best-practice techniques relevant to the course
+3043,practical challenges common in the field
+3054,domain-specific data types
+3064,standard file formats for the domain
+3073,domain-specific metrics
+3083,common frameworks for the field
+3092,identify scope and requirements
+3101,relevant standards or protocols
+3112,FALSE
+3122,FALSE
+3132,FALSE
+3142,FALSE
+3152,FALSE
+3162,The primary purpose is visualize and report data insights
+3172,Tableau Desktop
+3184,best-practice techniques relevant to the course
+3194,practical challenges common in the field
+3202,domain-specific data types
+3212,standard file formats for the domain
+3222,domain-specific metrics
+3234,common frameworks for the field
+3244,identify scope and requirements
+3251,relevant standards or protocols
+3262,FALSE
+3272,FALSE
+3282,FALSE
+3292,FALSE
+3302,FALSE
+3313,The primary purpose is store and process large-scale datasets
+3323,industry-standard tools for the field
+3334,data cleaning and normalization
+3342,overfitting or poor data quality
+3354,tabular data
+3363,CSV or SQL dump
+3374,domain-specific metrics
+3381,common frameworks for the field
+3392,collect and clean relevant data
+3401,relevant standards or protocols
+3412,FALSE
+3422,FALSE
+3431,TRUE
+3442,FALSE
+3452,FALSE
+3461,The primary purpose is visualize and report data insights
+3471,Figma
+3483,user testing and prototyping
+3494,balancing aesthetics with usability
+3502,domain-specific data types
+3514,standard file formats for the domain
+3522,user engagement or accuracy of data
+3532,common frameworks for the field
+3544,define user needs and wireframes
+3551,relevant standards or protocols
+3561,TRUE
+3572,FALSE
+3582,FALSE
+3592,FALSE
+3602,FALSE
+3613,The primary purpose is automate deployment and manage containers
+3622,industry-standard tools for the field
+3633,automated testing and containerization
+3644,practical challenges common in the field
+3654,domain-specific data types
+3664,standard file formats for the domain
+3674,domain-specific metrics
+3682,Docker and Jenkins
+3692,identify scope and requirements
+3703,relevant standards or protocols
+3712,FALSE
+3722,FALSE
+3732,FALSE
+3741,TRUE
+3752,FALSE
+3764,The primary purpose is automate deployment and manage containers
+3772,Docker and kubectl
+3784,automated testing and containerization
+3793,orchestrating containers at scale
+3802,domain-specific data types
+3811,standard file formats for the domain
+3823,domain-specific metrics
+3833,Docker and Jenkins
+3842,containerize the application
+3853,relevant standards or protocols
+3862,FALSE
+3872,FALSE
+3882,FALSE
+3891,TRUE
+3902,FALSE
+3911,The primary purpose is automate deployment and manage containers
+3921,Docker and kubectl
+3931,best-practice techniques relevant to the course
+3941,orchestrating containers at scale
+3954,domain-specific data types
+3964,standard file formats for the domain
+3972,domain-specific metrics
+3983,common frameworks for the field
+3991,identify scope and requirements
+4003,relevant standards or protocols
+4012,FALSE
+4022,FALSE
+4032,FALSE
+4041,TRUE
+4052,FALSE
+4064,The primary purpose is teach practical skills relevant to the course topic
+4072,industry-standard tools for the field
+4082,best-practice techniques relevant to the course
+4094,practical challenges common in the field
+4103,domain-specific data types
+4114,standard file formats for the domain
+4123,domain-specific metrics
+4134,common frameworks for the field
+4142,identify scope and requirements
+4153,relevant standards or protocols
+4162,FALSE
+4172,FALSE
+4182,FALSE
+4192,FALSE
+4202,FALSE
+4213,The primary purpose is promote content and engage audiences online
+4222,industry-standard tools for the field
+4232,best-practice techniques relevant to the course
+4242,practical challenges common in the field
+4251,domain-specific data types
+4263,standard file formats for the domain
+4272,domain-specific metrics
+4284,common frameworks for the field
+4294,identify scope and requirements
+4304,relevant standards or protocols
+4312,FALSE
+4322,FALSE
+4332,FALSE
+4342,FALSE
+4352,FALSE
+4364,The primary purpose is promote content and engage audiences online
+4371,industry-standard tools for the field
+4381,best-practice techniques relevant to the course
+4391,practical challenges common in the field
+4401,domain-specific data types
+4412,standard file formats for the domain
+4423,domain-specific metrics
+4431,common frameworks for the field
+4442,identify scope and requirements
+4451,relevant standards or protocols
+4462,FALSE
+4472,FALSE
+4482,FALSE
+4492,FALSE
+4502,FALSE
+4514,The primary purpose is promote content and engage audiences online
+4524,industry-standard tools for the field
+4534,best-practice techniques relevant to the course
+4543,practical challenges common in the field
+4554,domain-specific data types
+4564,standard file formats for the domain
+4574,domain-specific metrics
+4583,common frameworks for the field
+4592,identify scope and requirements
+4602,relevant standards or protocols
+4612,FALSE
+4622,FALSE
+4632,FALSE
+4642,FALSE
+4652,FALSE
+4661,The primary purpose is promote content and engage audiences online
+4673,industry-standard tools for the field
+4684,best-practice techniques relevant to the course
+4691,practical challenges common in the field
+4704,domain-specific data types
+4713,standard file formats for the domain
+4724,domain-specific metrics
+4733,common frameworks for the field
+4743,identify scope and requirements
+4752,relevant standards or protocols
+4762,FALSE
+4772,FALSE
+4782,FALSE
+4792,FALSE
+4802,FALSE
+4814,The primary purpose is write and maintain software code
+4823,industry-standard tools for the field
+4832,best-practice techniques relevant to the course
+4843,practical challenges common in the field
+4852,domain-specific data types
+4861,standard file formats for the domain
+4872,domain-specific metrics
+4883,common frameworks for the field
+4894,identify scope and requirements
+4903,relevant standards or protocols
+4912,FALSE
+4921,TRUE
+4932,FALSE
+4942,FALSE
+4952,FALSE
+4962,The primary purpose is connect and control hardware devices
+4973,industry-standard tools for the field
+4982,best-practice techniques relevant to the course
+4994,practical challenges common in the field
+5004,domain-specific data types
+5012,standard file formats for the domain
+5023,domain-specific metrics
+5032,common frameworks for the field
+5041,identify scope and requirements
+5052,relevant standards or protocols
+5062,FALSE
+5072,FALSE
+5082,FALSE
+5092,FALSE
+5102,FALSE
+5114,The primary purpose is teach practical skills relevant to the course topic
+5121,industry-standard tools for the field
+5132,best-practice techniques relevant to the course
+5142,practical challenges common in the field
+5154,domain-specific data types
+5161,standard file formats for the domain
+5174,domain-specific metrics
+5184,common frameworks for the field
+5193,identify scope and requirements
+5202,relevant standards or protocols
+5212,FALSE
+5222,FALSE
+5232,FALSE
+5242,FALSE
+5252,FALSE
+5264,The primary purpose is teach practical skills relevant to the course topic
+5272,industry-standard tools for the field
+5281,best-practice techniques relevant to the course
+5293,practical challenges common in the field
+5301,domain-specific data types
+5312,standard file formats for the domain
+5321,domain-specific metrics
+5331,common frameworks for the field
+5341,identify scope and requirements
+5354,relevant standards or protocols
+5362,FALSE
+5372,FALSE
+5382,FALSE
+5392,FALSE
+5402,FALSE
+5411,The primary purpose is teach practical skills relevant to the course topic
+5421,industry-standard tools for the field
+5433,best-practice techniques relevant to the course
+5443,practical challenges common in the field
+5453,domain-specific data types
+5462,standard file formats for the domain
+5472,accuracy or F1 score
+5484,Scikit-learn or TensorFlow
+5492,identify scope and requirements
+5504,relevant standards or protocols
+5512,FALSE
+5522,FALSE
+5531,TRUE
+5542,FALSE
+5552,FALSE
+5564,The primary purpose is write and maintain software code
+5572,industry-standard tools for the field
+5581,best-practice techniques relevant to the course
+5591,practical challenges common in the field
+5604,domain-specific data types
+5612,standard file formats for the domain
+5621,domain-specific metrics
+5631,common frameworks for the field
+5641,identify scope and requirements
+5654,relevant standards or protocols
+5662,FALSE
+5671,TRUE
+5682,FALSE
+5692,FALSE
+5702,FALSE
+5712,The primary purpose is teach practical skills relevant to the course topic
+5724,industry-standard tools for the field
+5732,best-practice techniques relevant to the course
+5744,practical challenges common in the field
+5751,domain-specific data types
+5762,standard file formats for the domain
+5771,domain-specific metrics
+5781,Node
+5793,identify scope and requirements
+5801,relevant standards or protocols
+5812,FALSE
+5822,FALSE
+5832,FALSE
+5842,FALSE
+5852,FALSE
+5862,The primary purpose is teach practical skills relevant to the course topic
+5872,industry-standard tools for the field
+5883,best-practice techniques relevant to the course
+5894,practical challenges common in the field
+5901,domain-specific data types
+5912,standard file formats for the domain
+5922,domain-specific metrics
+5933,common frameworks for the field
+5942,identify scope and requirements
+5953,relevant standards or protocols
+5962,FALSE
+5972,FALSE
+5982,FALSE
+5992,FALSE
+6002,FALSE
+6013,The primary purpose is teach practical skills relevant to the course topic
+6024,industry-standard tools for the field
+6032,best-practice techniques relevant to the course
+6043,practical challenges common in the field
+6053,domain-specific data types
+6062,standard file formats for the domain
+6072,domain-specific metrics
+6081,common frameworks for the field
+6092,identify scope and requirements
+6101,relevant standards or protocols
+6112,FALSE
+6122,FALSE
+6132,FALSE
+6142,FALSE
+6152,FALSE
+6163,The primary purpose is teach practical skills relevant to the course topic
+6173,industry-standard tools for the field
+6181,best-practice techniques relevant to the course
+6194,practical challenges common in the field
+6201,domain-specific data types
+6214,standard file formats for the domain
+6221,domain-specific metrics
+6234,Node
+6241,identify scope and requirements
+6254,relevant standards or protocols
+6262,FALSE
+6272,FALSE
+6282,FALSE
+6292,FALSE
+6302,FALSE
+6313,The primary purpose is teach practical skills relevant to the course topic
+6323,industry-standard tools for the field
+6331,best-practice techniques relevant to the course
+6344,practical challenges common in the field
+6351,domain-specific data types
+6363,standard file formats for the domain
+6371,domain-specific metrics
+6382,Node
+6393,identify scope and requirements
+6401,relevant standards or protocols
+6412,FALSE
+6422,FALSE
+6432,FALSE
+6442,FALSE
+6452,FALSE
+6461,The primary purpose is teach practical skills relevant to the course topic
+6474,industry-standard tools for the field
+6481,best-practice techniques relevant to the course
+6493,practical challenges common in the field
+6503,domain-specific data types
+6514,standard file formats for the domain
+6521,domain-specific metrics
+6534,Node
+6541,identify scope and requirements
+6553,relevant standards or protocols
+6562,FALSE
+6572,FALSE
+6582,FALSE
+6592,FALSE
+6602,FALSE
+6614,The primary purpose is design and build interactive games or 3D content
+6621,Unity Editor
+6634,best-practice techniques relevant to the course
+6642,practical challenges common in the field
+6653,domain-specific data types
+6662,standard file formats for the domain
+6671,domain-specific metrics
+6682,Unity engine
+6693,identify scope and requirements
+6703,relevant standards or protocols
+6712,FALSE
+6721,TRUE
+6732,FALSE
+6742,FALSE
+6752,FALSE
+6762,The primary purpose is design and build interactive games or 3D content
+6773,Unity Editor
+6784,best-practice techniques relevant to the course
+6792,practical challenges common in the field
+6802,domain-specific data types
+6811,standard file formats for the domain
+6822,domain-specific metrics
+6834,Unity engine
+6843,identify scope and requirements
+6851,relevant standards or protocols
+6862,FALSE
+6872,FALSE
+6882,FALSE
+6892,FALSE
+6902,FALSE
+6912,The primary purpose is design and build interactive games or 3D content
+6921,Figma
+6934,user testing and prototyping
+6944,balancing aesthetics with usability
+6952,domain-specific data types
+6961,standard file formats for the domain
+6971,domain-specific metrics
+6982,common frameworks for the field
+6993,define user needs and wireframes
+7001,relevant standards or protocols
+7011,TRUE
+7022,FALSE
+7032,FALSE
+7042,FALSE
+7052,FALSE
+7064,The primary purpose is write and maintain software code
+7072,industry-standard tools for the field
+7084,best-practice techniques relevant to the course
+7092,practical challenges common in the field
+7103,domain-specific data types
+7111,standard file formats for the domain
+7123,domain-specific metrics
+7132,common frameworks for the field
+7142,identify scope and requirements
+7154,relevant standards or protocols
+7162,FALSE
+7171,TRUE
+7182,FALSE
+7192,FALSE
+7202,FALSE
+7212,The primary purpose is write and maintain software code
+7224,industry-standard tools for the field
+7231,best-practice techniques relevant to the course
+7243,practical challenges common in the field
+7254,domain-specific data types
+7263,standard file formats for the domain
+7274,domain-specific metrics
+7283,common frameworks for the field
+7291,identify scope and requirements
+7303,relevant standards or protocols
+7312,FALSE
+7321,TRUE
+7332,FALSE
+7342,FALSE
+7352,FALSE
+7364,The primary purpose is teach practical skills relevant to the course topic
+7371,industry-standard tools for the field
+7381,best-practice techniques relevant to the course
+7393,practical challenges common in the field
+7404,domain-specific data types
+7412,standard file formats for the domain
+7423,domain-specific metrics
+7433,common frameworks for the field
+7443,identify scope and requirements
+7452,relevant standards or protocols
+7462,FALSE
+7472,FALSE
+7482,FALSE
+7492,FALSE
+7502,FALSE
+7511,The primary purpose is connect and control hardware devices
+7522,industry-standard tools for the field
+7532,best-practice techniques relevant to the course
+7541,practical challenges common in the field
+7551,domain-specific data types
+7563,standard file formats for the domain
+7573,domain-specific metrics
+7584,common frameworks for the field
+7591,identify scope and requirements
+7601,relevant standards or protocols
+7612,FALSE
+7622,FALSE
+7632,FALSE
+7642,FALSE
+7652,FALSE
+7664,The primary purpose is teach practical skills relevant to the course topic
+7671,industry-standard tools for the field
+7683,best-practice techniques relevant to the course
+7692,practical challenges common in the field
+7702,domain-specific data types
+7713,standard file formats for the domain
+7723,domain-specific metrics
+7731,common frameworks for the field
+7744,identify scope and requirements
+7753,relevant standards or protocols
+7762,FALSE
+7772,FALSE
+7782,FALSE
+7792,FALSE
+7802,FALSE
+7811,The primary purpose is teach practical skills relevant to the course topic
+7821,industry-standard tools for the field
+7831,best-practice techniques relevant to the course
+7843,practical challenges common in the field
+7854,domain-specific data types
+7861,standard file formats for the domain
+7871,domain-specific metrics
+7882,common frameworks for the field
+7892,identify scope and requirements
+7904,relevant standards or protocols
+7912,FALSE
+7922,FALSE
+7932,FALSE
+7942,FALSE
+7952,FALSE
+7963,The primary purpose is teach practical skills relevant to the course topic
+7973,industry-standard tools for the field
+7983,best-practice techniques relevant to the course
+7993,practical challenges common in the field
+8002,domain-specific data types
+8014,standard file formats for the domain
+8023,domain-specific metrics
+8033,common frameworks for the field
+8042,identify scope and requirements
+8051,relevant standards or protocols
+8062,FALSE
+8072,FALSE
+8082,FALSE
+8092,FALSE
+8102,FALSE
+8113,The primary purpose is write and maintain software code
+8123,industry-standard tools for the field
+8133,best-practice techniques relevant to the course
+8143,practical challenges common in the field
+8151,domain-specific data types
+8164,standard file formats for the domain
+8174,domain-specific metrics
+8181,common frameworks for the field
+8193,identify scope and requirements
+8201,relevant standards or protocols
+8212,FALSE
+8221,TRUE
+8232,FALSE
+8242,FALSE
+8252,FALSE
+8262,The primary purpose is teach practical skills relevant to the course topic
+8273,industry-standard tools for the field
+8283,best-practice techniques relevant to the course
+8294,practical challenges common in the field
+8302,domain-specific data types
+8312,standard file formats for the domain
+8324,domain-specific metrics
+8332,common frameworks for the field
+8342,identify scope and requirements
+8352,relevant standards or protocols
+8362,FALSE
+8372,FALSE
+8382,FALSE
+8392,FALSE
+8402,FALSE
+8413,The primary purpose is write and maintain software code
+8423,industry-standard tools for the field
+8434,best-practice techniques relevant to the course
+8443,practical challenges common in the field
+8452,domain-specific data types
+8464,standard file formats for the domain
+8473,domain-specific metrics
+8482,common frameworks for the field
+8492,identify scope and requirements
+8504,relevant standards or protocols
+8512,FALSE
+8521,TRUE
+8532,FALSE
+8542,FALSE
+8552,FALSE
+8562,The primary purpose is teach practical skills relevant to the course topic
+8572,industry-standard tools for the field
+8583,best-practice techniques relevant to the course
+8593,practical challenges common in the field
+8602,domain-specific data types
+8614,standard file formats for the domain
+8623,domain-specific metrics
+8632,common frameworks for the field
+8641,identify scope and requirements
+8652,relevant standards or protocols
+8662,FALSE
+8672,FALSE
+8682,FALSE
+8692,FALSE
+8702,FALSE
+8713,The primary purpose is teach practical skills relevant to the course topic
+8724,industry-standard tools for the field
+8731,best-practice techniques relevant to the course
+8741,practical challenges common in the field
+8751,domain-specific data types
+8761,standard file formats for the domain
+8772,domain-specific metrics
+8783,common frameworks for the field
+8791,identify scope and requirements
+8804,relevant standards or protocols
+8812,FALSE
+8822,FALSE
+8832,FALSE
+8842,FALSE
+8852,FALSE
+8863,The primary purpose is teach practical skills relevant to the course topic
+8874,industry-standard tools for the field
+8881,best-practice techniques relevant to the course
+8893,practical challenges common in the field
+8901,domain-specific data types
+8914,standard file formats for the domain
+8922,domain-specific metrics
+8932,common frameworks for the field
+8943,identify scope and requirements
+8953,relevant standards or protocols
+8962,FALSE
+8972,FALSE
+8982,FALSE
+8992,FALSE
+9002,FALSE
+9013,The primary purpose is teach practical skills relevant to the course topic
+9021,industry-standard tools for the field
+9031,best-practice techniques relevant to the course
+9043,practical challenges common in the field
+9051,domain-specific data types
+9064,standard file formats for the domain
+9074,domain-specific metrics
+9081,common frameworks for the field
+9094,identify scope and requirements
+9101,relevant standards or protocols
+9112,FALSE
+9122,FALSE
+9132,FALSE
+9142,FALSE
+9152,FALSE
+9163,The primary purpose is teach practical skills relevant to the course topic
+9174,industry-standard tools for the field
+9182,best-practice techniques relevant to the course
+9194,practical challenges common in the field
+9203,domain-specific data types
+9214,standard file formats for the domain
+9221,domain-specific metrics
+9234,common frameworks for the field
+9241,identify scope and requirements
+9252,relevant standards or protocols
+9262,FALSE
+9272,FALSE
+9282,FALSE
+9292,FALSE
+9302,FALSE
+9313,The primary purpose is teach practical skills relevant to the course topic
+9322,industry-standard tools for the field
+9332,best-practice techniques relevant to the course
+9344,practical challenges common in the field
+9351,domain-specific data types
+9361,standard file formats for the domain
+9374,domain-specific metrics
+9381,common frameworks for the field
+9391,identify scope and requirements
+9402,relevant standards or protocols
+9412,FALSE
+9422,FALSE
+9432,FALSE
+9442,FALSE
+9452,FALSE
+9463,The primary purpose is write and maintain software code
+9473,Figma
+9483,user testing and prototyping
+9491,balancing aesthetics with usability
+9503,domain-specific data types
+9512,standard file formats for the domain
+9522,domain-specific metrics
+9531,common frameworks for the field
+9544,define user needs and wireframes
+9551,relevant standards or protocols
+9561,TRUE
+9571,TRUE
+9582,FALSE
+9592,FALSE
+9602,FALSE
+9614,The primary purpose is write and maintain software code
+9621,Python with Pandas
+9634,best-practice techniques relevant to the course
+9644,practical challenges common in the field
+9652,domain-specific data types
+9661,standard file formats for the domain
+9672,domain-specific metrics
+9682,Scikit-learn or TensorFlow
+9694,identify scope and requirements
+9704,relevant standards or protocols
+9712,FALSE
+9721,TRUE
+9732,FALSE
+9742,FALSE
+9752,FALSE
+9764,The primary purpose is automate deployment and manage containers
+9773,industry-standard tools for the field
+9781,automated testing and containerization
+9794,practical challenges common in the field
+9801,domain-specific data types
+9813,standard file formats for the domain
+9823,domain-specific metrics
+9831,Docker and Jenkins
+9842,identify scope and requirements
+9853,relevant standards or protocols
+9862,FALSE
+9872,FALSE
+9882,FALSE
+9891,TRUE
+9902,FALSE
+9912,The primary purpose is automate deployment and manage containers
+9921,Docker and kubectl
+9934,automated testing and containerization
+9942,orchestrating containers at scale
+9952,domain-specific data types
+9961,standard file formats for the domain
+9974,domain-specific metrics
+9982,Docker and Jenkins
+9991,containerize the application
+10002,relevant standards or protocols
+10012,FALSE
+10022,FALSE
+10032,FALSE
+10041,TRUE
+10052,FALSE
+10061,The primary purpose is teach practical skills relevant to the course topic
+10072,industry-standard tools for the field
+10081,best-practice techniques relevant to the course
+10093,practical challenges common in the field
+10103,domain-specific data types
+10114,standard file formats for the domain
+10122,domain-specific metrics
+10132,common frameworks for the field
+10142,identify scope and requirements
+10154,relevant standards or protocols
+10162,FALSE
+10172,FALSE
+10182,FALSE
+10191,TRUE
+10202,FALSE
+10211,The primary purpose is store and process large-scale datasets
+10222,industry-standard tools for the field
+10232,data cleaning and normalization
+10244,overfitting or poor data quality
+10252,tabular data
+10264,CSV or SQL dump
+10271,domain-specific metrics
+10283,common frameworks for the field
+10292,collect and clean relevant data
+10301,relevant standards or protocols
+10312,FALSE
+10322,FALSE
+10331,TRUE
+10342,FALSE
+10352,FALSE
+10361,The primary purpose is teach practical skills relevant to the course topic
+10373,industry-standard tools for the field
+10382,best-practice techniques relevant to the course
+10392,practical challenges common in the field
+10403,domain-specific data types
+10413,standard file formats for the domain
+10424,domain-specific metrics
+10431,common frameworks for the field
+10443,identify scope and requirements
+10453,relevant standards or protocols
+10462,FALSE
+10472,FALSE
+10482,FALSE
+10492,FALSE
+10502,FALSE
+10513,The primary purpose is visualize and report data insights
+10522,industry-standard tools for the field
+10532,best-practice techniques relevant to the course
+10541,practical challenges common in the field
+10551,domain-specific data types
+10562,CSV or SQL dump
+10572,user engagement or accuracy of data
+10584,common frameworks for the field
+10594,define user needs and wireframes
+10602,relevant standards or protocols
+10611,TRUE
+10622,FALSE
+10632,FALSE
+10642,FALSE
+10652,FALSE
+10664,The primary purpose is teach practical skills relevant to the course topic
+10671,industry-standard tools for the field
+10681,best-practice techniques relevant to the course
+10693,practical challenges common in the field
+10701,domain-specific data types
+10714,standard file formats for the domain
+10721,domain-specific metrics
+10734,common frameworks for the field
+10741,identify scope and requirements
+10752,relevant standards or protocols
+10762,FALSE
+10772,FALSE
+10782,FALSE
+10792,FALSE
+10802,FALSE
+10811,The primary purpose is write and maintain software code
+10823,Python with Pandas
+10833,best-practice techniques relevant to the course
+10843,practical challenges common in the field
+10852,domain-specific data types
+10864,standard file formats for the domain
+10873,domain-specific metrics
+10884,Scikit-learn or TensorFlow
+10894,identify scope and requirements
+10904,relevant standards or protocols
+10912,FALSE
+10921,TRUE
+10932,FALSE
+10942,FALSE
+10952,FALSE
+10962,The primary purpose is automate deployment and manage containers
+10974,industry-standard tools for the field
+10984,automated testing and containerization
+10993,practical challenges common in the field
+11003,domain-specific data types
+11012,standard file formats for the domain
+11023,domain-specific metrics
+11031,Docker and Jenkins
+11042,identify scope and requirements
+11051,relevant standards or protocols
+11062,FALSE
+11072,FALSE
+11082,FALSE
+11091,TRUE
+11102,FALSE
+11112,The primary purpose is automate deployment and manage containers
+11122,Docker and kubectl
+11132,automated testing and containerization
+11141,orchestrating containers at scale
+11151,domain-specific data types
+11164,standard file formats for the domain
+11171,domain-specific metrics
+11181,Docker and Jenkins
+11194,containerize the application
+11203,relevant standards or protocols
+11212,FALSE
+11222,FALSE
+11232,FALSE
+11241,TRUE
+11252,FALSE
+11262,The primary purpose is teach practical skills relevant to the course topic
+11273,industry-standard tools for the field
+11282,best-practice techniques relevant to the course
+11291,practical challenges common in the field
+11301,domain-specific data types
+11313,standard file formats for the domain
+11323,domain-specific metrics
+11333,common frameworks for the field
+11343,identify scope and requirements
+11354,relevant standards or protocols
+11362,FALSE
+11372,FALSE
+11382,FALSE
+11391,TRUE
+11402,FALSE
+11412,The primary purpose is promote content and engage audiences online
+11421,industry-standard tools for the field
+11431,best-practice techniques relevant to the course
+11441,practical challenges common in the field
+11454,domain-specific data types
+11463,standard file formats for the domain
+11473,domain-specific metrics
+11483,common frameworks for the field
+11494,identify scope and requirements
+11503,relevant standards or protocols
+11512,FALSE
+11522,FALSE
+11532,FALSE
+11542,FALSE
+11552,FALSE
+11562,The primary purpose is build models that make predictions from data
+11572,TensorFlow or PyTorch
+11584,best-practice techniques relevant to the course
+11594,practical challenges common in the field
+11603,domain-specific data types
+11612,standard file formats for the domain
+11624,domain-specific metrics
+11633,common frameworks for the field
+11644,identify scope and requirements
+11654,relevant standards or protocols
+11662,FALSE
+11672,FALSE
+11682,FALSE
+11692,FALSE
+11702,FALSE
+11711,The primary purpose is teach practical skills relevant to the course topic
+11724,industry-standard tools for the field
+11734,best-practice techniques relevant to the course
+11742,practical challenges common in the field
+11754,domain-specific data types
+11761,standard file formats for the domain
+11773,domain-specific metrics
+11784,common frameworks for the field
+11794,identify scope and requirements
+11802,relevant standards or protocols
+11812,FALSE
+11822,FALSE
+11831,TRUE
+11842,FALSE
+11852,FALSE
+11864,The primary purpose is design and build interactive games or 3D content
+11873,Unity Editor
+11881,best-practice techniques relevant to the course
+11893,practical challenges common in the field
+11904,domain-specific data types
+11914,standard file formats for the domain
+11921,domain-specific metrics
+11932,Unity engine
+11942,identify scope and requirements
+11954,relevant standards or protocols
+11962,FALSE
+11971,TRUE
+11982,FALSE
+11992,FALSE
+12002,FALSE
+12013,The primary purpose is teach practical skills relevant to the course topic
+12023,industry-standard tools for the field
+12034,best-practice techniques relevant to the course
+12043,practical challenges common in the field
+12052,domain-specific data types
+12064,standard file formats for the domain
+12073,domain-specific metrics
+12082,common frameworks for the field
+12092,identify scope and requirements
+12103,relevant standards or protocols
+12112,FALSE
+12122,FALSE
+12132,FALSE
+12142,FALSE
+12152,FALSE
+12162,The primary purpose is teach practical skills relevant to the course topic
+12173,industry-standard tools for the field
+12184,best-practice techniques relevant to the course
+12193,practical challenges common in the field
+12203,domain-specific data types
+12211,standard file formats for the domain
+12222,domain-specific metrics
+12233,common frameworks for the field
+12244,identify scope and requirements
+12252,relevant standards or protocols
+12262,FALSE
+12272,FALSE
+12282,FALSE
+12291,TRUE
+12302,FALSE
+12314,The primary purpose is teach practical skills relevant to the course topic
+12323,industry-standard tools for the field
+12331,best-practice techniques relevant to the course
+12343,practical challenges common in the field
+12353,domain-specific data types
+12363,standard file formats for the domain
+12371,domain-specific metrics
+12384,common frameworks for the field
+12392,identify scope and requirements
+12401,relevant standards or protocols
+12412,FALSE
+12422,FALSE
+12432,FALSE
+12442,FALSE
+12452,FALSE
+12462,The primary purpose is teach practical skills relevant to the course topic
+12471,industry-standard tools for the field
+12481,best-practice techniques relevant to the course
+12494,practical challenges common in the field
+12503,domain-specific data types
+12512,standard file formats for the domain
+12522,domain-specific metrics
+12534,common frameworks for the field
+12544,identify scope and requirements
+12553,relevant standards or protocols
+12562,FALSE
+12572,FALSE
+12582,FALSE
+12592,FALSE
+12602,FALSE
+12611,The primary purpose is teach practical skills relevant to the course topic
+12621,industry-standard tools for the field
+12633,best-practice techniques relevant to the course
+12641,practical challenges common in the field
+12654,domain-specific data types
+12664,standard file formats for the domain
+12674,domain-specific metrics
+12683,common frameworks for the field
+12692,identify scope and requirements
+12702,relevant standards or protocols
+12712,FALSE
+12722,FALSE
+12732,FALSE
+12742,FALSE
+12752,FALSE
+12762,The primary purpose is teach practical skills relevant to the course topic
+12773,industry-standard tools for the field
+12783,best-practice techniques relevant to the course
+12794,practical challenges common in the field
+12802,domain-specific data types
+12811,standard file formats for the domain
+12822,domain-specific metrics
+12831,common frameworks for the field
+12843,identify scope and requirements
+12852,relevant standards or protocols
+12862,FALSE
+12872,FALSE
+12882,FALSE
+12892,FALSE
+12902,FALSE
+12911,The primary purpose is teach practical skills relevant to the course topic
+12923,industry-standard tools for the field
+12931,best-practice techniques relevant to the course
+12941,practical challenges common in the field
+12951,domain-specific data types
+12961,standard file formats for the domain
+12974,domain-specific metrics
+12984,common frameworks for the field
+12994,identify scope and requirements
+13003,relevant standards or protocols
+13012,FALSE
+13022,FALSE
+13032,FALSE
+13042,FALSE
+13052,FALSE
+13062,The primary purpose is create user-centered visual designs
+13074,Figma
+13084,user testing and prototyping
+13091,practical challenges common in the field
+13103,domain-specific data types
+13111,standard file formats for the domain
+13124,domain-specific metrics
+13134,common frameworks for the field
+13144,identify scope and requirements
+13152,relevant standards or protocols
+13161,TRUE
+13172,FALSE
+13182,FALSE
+13192,FALSE
+13202,FALSE
+13214,The primary purpose is teach practical skills relevant to the course topic
+13224,industry-standard tools for the field
+13232,best-practice techniques relevant to the course
+13241,practical challenges common in the field
+13251,multimedia files
+13262,PNG or OBJ
+13272,domain-specific metrics
+13283,common frameworks for the field
+13293,identify scope and requirements
+13302,relevant standards or protocols
+13312,FALSE
+13322,FALSE
+13332,FALSE
+13342,FALSE
+13352,FALSE
+13364,The primary purpose is teach practical skills relevant to the course topic
+13371,industry-standard tools for the field
+13381,best-practice techniques relevant to the course
+13392,practical challenges common in the field
+13404,domain-specific data types
+13411,standard file formats for the domain
+13421,domain-specific metrics
+13432,common frameworks for the field
+13444,identify scope and requirements
+13453,relevant standards or protocols
+13462,FALSE
+13472,FALSE
+13481,TRUE
+13492,FALSE
+13502,FALSE
+13513,The primary purpose is build models that make predictions from data
+13521,TensorFlow or PyTorch
+13532,best-practice techniques relevant to the course
+13542,practical challenges common in the field
+13551,domain-specific data types
+13564,standard file formats for the domain
+13574,domain-specific metrics
+13583,common frameworks for the field
+13594,identify scope and requirements
+13603,relevant standards or protocols
+13612,FALSE
+13622,FALSE
+13632,FALSE
+13642,FALSE
+13652,FALSE
+13661,The primary purpose is store and process large-scale datasets
+13673,industry-standard tools for the field
+13682,data cleaning and normalization
+13694,overfitting or poor data quality
+13701,tabular data
+13711,CSV or SQL dump
+13722,domain-specific metrics
+13734,common frameworks for the field
+13741,collect and clean relevant data
+13751,relevant standards or protocols
+13762,FALSE
+13772,FALSE
+13781,TRUE
+13792,FALSE
+13802,FALSE
+13814,The primary purpose is design and build interactive games or 3D content
+13822,Unity Editor
+13832,best-practice techniques relevant to the course
+13844,practical challenges common in the field
+13853,domain-specific data types
+13864,PNG or OBJ
+13874,domain-specific metrics
+13884,Unity engine
+13894,identify scope and requirements
+13903,relevant standards or protocols
+13912,FALSE
+13921,TRUE
+13932,FALSE
+13942,FALSE
+13952,FALSE
+13964,The primary purpose is teach practical skills relevant to the course topic
+13972,industry-standard tools for the field
+13981,best-practice techniques relevant to the course
+13993,practical challenges common in the field
+14001,domain-specific data types
+14011,standard file formats for the domain
+14021,domain-specific metrics
+14033,common frameworks for the field
+14043,identify scope and requirements
+14051,relevant standards or protocols
+14062,FALSE
+14072,FALSE
+14082,FALSE
+14092,FALSE
+14102,FALSE
+14111,The primary purpose is design and build interactive games or 3D content
+14123,industry-standard tools for the field
+14134,best-practice techniques relevant to the course
+14141,practical challenges common in the field
+14152,domain-specific data types
+14164,PNG or OBJ
+14173,domain-specific metrics
+14183,common frameworks for the field
+14192,identify scope and requirements
+14203,relevant standards or protocols
+14212,FALSE
+14222,FALSE
+14232,FALSE
+14242,FALSE
+14252,FALSE
+14264,The primary purpose is create user-centered visual designs
+14274,Figma
+14282,user testing and prototyping
+14293,balancing aesthetics with usability
+14303,domain-specific data types
+14311,standard file formats for the domain
+14321,domain-specific metrics
+14331,common frameworks for the field
+14344,define user needs and wireframes
+14352,relevant standards or protocols
+14361,TRUE
+14372,FALSE
+14382,FALSE
+14392,FALSE
+14402,FALSE
+14414,The primary purpose is build models that make predictions from data
+14423,industry-standard tools for the field
+14432,feature engineering or regularization
+14444,practical challenges common in the field
+14454,domain-specific data types
+14464,standard file formats for the domain
+14471,accuracy or F1 score
+14482,common frameworks for the field
+14492,identify scope and requirements
+14502,relevant standards or protocols
+14512,FALSE
+14522,FALSE
+14532,FALSE
+14542,FALSE
+14552,FALSE
+14563,The primary purpose is build models that make predictions from data
+14571,industry-standard tools for the field
+14581,feature engineering or regularization
+14592,practical challenges common in the field
+14603,domain-specific data types
+14611,standard file formats for the domain
+14622,accuracy or F1 score
+14632,common frameworks for the field
+14642,identify scope and requirements
+14651,relevant standards or protocols
+14662,FALSE
+14672,FALSE
+14682,FALSE
+14692,FALSE
+14702,FALSE
+14712,The primary purpose is teach practical skills relevant to the course topic
+14724,industry-standard tools for the field
+14734,best-practice techniques relevant to the course
+14743,practical challenges common in the field
+14753,text data
+14764,standard file formats for the domain
+14774,domain-specific metrics
+14783,common frameworks for the field
+14794,identify scope and requirements
+14803,relevant standards or protocols
+14812,FALSE
+14822,FALSE
+14832,FALSE
+14842,FALSE
+14852,FALSE
+14861,The primary purpose is build models that make predictions from data
+14871,TensorFlow or PyTorch
+14881,best-practice techniques relevant to the course
+14894,practical challenges common in the field
+14902,domain-specific data types
+14911,standard file formats for the domain
+14923,domain-specific metrics
+14934,common frameworks for the field
+14943,identify scope and requirements
+14951,relevant standards or protocols
+14962,FALSE
+14972,FALSE
+14982,FALSE
+14992,FALSE
+15002,FALSE
+15014,The primary purpose is store and process large-scale datasets
+15023,SQL engines or Apache Spark
+15034,data cleaning and normalization
+15042,overfitting or poor data quality
+15051,tabular data
+15063,CSV or SQL dump
+15073,domain-specific metrics
+15082,common frameworks for the field
+15094,collect and clean relevant data
+15101,relevant standards or protocols
+15112,FALSE
+15122,FALSE
+15131,TRUE
+15142,FALSE
+15152,FALSE
+15161,The primary purpose is store and process large-scale datasets
+15173,industry-standard tools for the field
+15183,data cleaning and normalization
+15191,practical challenges common in the field
+15201,domain-specific data types
+15212,standard file formats for the domain
+15221,domain-specific metrics
+15231,common frameworks for the field
+15243,identify scope and requirements
+15253,relevant standards or protocols
+15262,FALSE
+15272,FALSE
+15281,TRUE
+15292,FALSE
+15302,FALSE
+15314,The primary purpose is visualize and report data insights
+15322,Power BI Desktop
+15332,best-practice techniques relevant to the course
+15341,practical challenges common in the field
+15352,domain-specific data types
+15362,standard file formats for the domain
+15372,domain-specific metrics
+15382,common frameworks for the field
+15393,identify scope and requirements
+15403,relevant standards or protocols
+15412,FALSE
+15422,FALSE
+15432,FALSE
+15442,FALSE
+15452,FALSE
+15464,The primary purpose is visualize and report data insights
+15472,industry-standard tools for the field
+15483,data cleaning and normalization
+15493,overfitting or poor data quality
+15502,tabular data
+15513,CSV or SQL dump
+15524,user engagement or accuracy of data
+15532,common frameworks for the field
+15544,collect and clean relevant data
+15552,relevant standards or protocols
+15562,FALSE
+15572,FALSE
+15581,TRUE
+15592,FALSE
+15602,FALSE
+15613,The primary purpose is teach practical skills relevant to the course topic
+15621,industry-standard tools for the field
+15634,best-practice techniques relevant to the course
+15641,practical challenges common in the field
+15652,domain-specific data types
+15662,standard file formats for the domain
+15674,mean squared error
+15684,common frameworks for the field
+15691,identify scope and requirements
+15704,relevant standards or protocols
+15712,FALSE
+15722,FALSE
+15732,FALSE
+15742,FALSE
+15752,FALSE
+15762,The primary purpose is build models that make predictions from data
+15771,TensorFlow or PyTorch
+15783,best-practice techniques relevant to the course
+15792,keeping systems updated and secure
+15802,packet and traffic logs
+15812,standard file formats for the domain
+15822,domain-specific metrics
+15832,common frameworks for the field
+15843,identify scope and requirements
+15854,HTTPS or TLS
+15862,FALSE
+15872,FALSE
+15882,FALSE
+15892,FALSE
+15901,TRUE
+15913,The primary purpose is teach practical skills relevant to the course topic
+15924,industry-standard tools for the field
+15932,best-practice techniques relevant to the course
+15943,practical challenges common in the field
+15954,domain-specific data types
+15962,standard file formats for the domain
+15974,domain-specific metrics
+15984,common frameworks for the field
+15994,identify scope and requirements
+16003,relevant standards or protocols
+16012,FALSE
+16022,FALSE
+16032,FALSE
+16042,FALSE
+16052,FALSE
+16064,The primary purpose is teach practical skills relevant to the course topic
+16074,industry-standard tools for the field
+16081,best-practice techniques relevant to the course
+16094,practical challenges common in the field
+16101,domain-specific data types
+16113,standard file formats for the domain
+16121,domain-specific metrics
+16133,common frameworks for the field
+16141,identify scope and requirements
+16151,relevant standards or protocols
+16162,FALSE
+16172,FALSE
+16182,FALSE
+16192,FALSE
+16202,FALSE
+16213,The primary purpose is protect and manage network communications
+16223,Wireshark or Nmap
+16233,best-practice techniques relevant to the course
+16242,practical challenges common in the field
+16254,domain-specific data types
+16261,standard file formats for the domain
+16272,domain-specific metrics
+16281,common frameworks for the field
+16292,identify scope and requirements
+16304,relevant standards or protocols
+16312,FALSE
+16322,FALSE
+16332,FALSE
+16342,FALSE
+16351,TRUE
+16362,The primary purpose is protect and manage network communications
+16373,Wireshark or Nmap
+16381,best-practice techniques relevant to the course
+16392,keeping systems updated and secure
+16401,packet and traffic logs
+16411,standard file formats for the domain
+16423,domain-specific metrics
+16434,common frameworks for the field
+16442,identify scope and requirements
+16451,HTTPS or TLS
+16462,FALSE
+16472,FALSE
+16482,FALSE
+16492,FALSE
+16501,TRUE
+16512,The primary purpose is identify and mitigate security risks
+16522,industry-standard tools for the field
+16533,best-practice techniques relevant to the course
+16544,practical challenges common in the field
+16554,domain-specific data types
+16563,standard file formats for the domain
+16571,domain-specific metrics
+16583,common frameworks for the field
+16591,identify scope and requirements
+16603,relevant standards or protocols
+16612,FALSE
+16622,FALSE
+16632,FALSE
+16642,FALSE
+16651,TRUE
+16662,The primary purpose is identify and mitigate security risks
+16672,industry-standard tools for the field
+16684,best-practice techniques relevant to the course
+16694,practical challenges common in the field
+16702,domain-specific data types
+16713,standard file formats for the domain
+16721,domain-specific metrics
+16731,common frameworks for the field
+16744,identify scope and requirements
+16752,relevant standards or protocols
+16762,FALSE
+16772,FALSE
+16782,FALSE
+16792,FALSE
+16801,TRUE
+16813,The primary purpose is store and process large-scale datasets
+16824,industry-standard tools for the field
+16831,data cleaning and normalization
+16841,overfitting or poor data quality
+16853,tabular data
+16861,CSV or SQL dump
+16872,domain-specific metrics
+16884,common frameworks for the field
+16894,collect and clean relevant data
+16903,relevant standards or protocols
+16912,FALSE
+16922,FALSE
+16931,TRUE
+16942,FALSE
+16952,FALSE
+16961,The primary purpose is build models that make predictions from data
+16974,TensorFlow or PyTorch
+16983,feature engineering or regularization
+16994,overfitting or poor data quality
+17003,domain-specific data types
+17014,standard file formats for the domain
+17022,domain-specific metrics
+17031,common frameworks for the field
+17042,identify scope and requirements
+17053,relevant standards or protocols
+17062,FALSE
+17072,FALSE
+17082,FALSE
+17092,FALSE
+17102,FALSE
+17112,The primary purpose is store and process large-scale datasets
+17121,industry-standard tools for the field
+17133,data cleaning and normalization
+17141,overfitting or poor data quality
+17154,tabular data
+17162,CSV or SQL dump
+17174,domain-specific metrics
+17181,common frameworks for the field
+17192,collect and clean relevant data
+17204,relevant standards or protocols
+17212,FALSE
+17222,FALSE
+17231,TRUE
+17242,FALSE
+17252,FALSE
+17262,The primary purpose is store and process large-scale datasets
+17274,SQL engines or Apache Spark
+17281,best-practice techniques relevant to the course
+17293,practical challenges common in the field
+17303,domain-specific data types
+17313,standard file formats for the domain
+17323,domain-specific metrics
+17334,common frameworks for the field
+17341,identify scope and requirements
+17352,relevant standards or protocols
+17362,FALSE
+17372,FALSE
+17381,TRUE
+17392,FALSE
+17402,FALSE
+17414,The primary purpose is design and build interactive games or 3D content
+17422,Unity Editor
+17434,best-practice techniques relevant to the course
+17441,practical challenges common in the field
+17453,domain-specific data types
+17463,standard file formats for the domain
+17474,domain-specific metrics
+17484,Unity engine
+17491,identify scope and requirements
+17503,relevant standards or protocols
+17512,FALSE
+17521,TRUE
+17532,FALSE
+17542,FALSE
+17552,FALSE
+17563,The primary purpose is design and build interactive games or 3D content
+17572,industry-standard tools for the field
+17583,best-practice techniques relevant to the course
+17594,practical challenges common in the field
+17603,domain-specific data types
+17611,PNG or OBJ
+17624,domain-specific metrics
+17631,common frameworks for the field
+17643,identify scope and requirements
+17652,relevant standards or protocols
+17662,FALSE
+17672,FALSE
+17682,FALSE
+17692,FALSE
+17702,FALSE
+17712,The primary purpose is design and build interactive games or 3D content
+17723,Figma
+17733,user testing and prototyping
+17744,balancing aesthetics with usability
+17752,domain-specific data types
+17761,standard file formats for the domain
+17774,domain-specific metrics
+17782,common frameworks for the field
+17794,define user needs and wireframes
+17802,relevant standards or protocols
+17811,TRUE
+17822,FALSE
+17832,FALSE
+17842,FALSE
+17852,FALSE
+17863,The primary purpose is write and maintain software code
+17871,Unity Editor
+17882,best-practice techniques relevant to the course
+17892,practical challenges common in the field
+17903,domain-specific data types
+17911,standard file formats for the domain
+17921,domain-specific metrics
+17931,Unity engine
+17943,identify scope and requirements
+17952,relevant standards or protocols
+17962,FALSE
+17971,TRUE
+17982,FALSE
+17992,FALSE
+18002,FALSE
+18014,The primary purpose is teach practical skills relevant to the course topic
+18021,industry-standard tools for the field
+18032,best-practice techniques relevant to the course
+18042,practical challenges common in the field
+18052,domain-specific data types
+18064,standard file formats for the domain
+18072,domain-specific metrics
+18081,common frameworks for the field
+18093,identify scope and requirements
+18103,relevant standards or protocols
+18112,FALSE
+18121,TRUE
+18132,FALSE
+18142,FALSE
+18152,FALSE
+18164,The primary purpose is teach practical skills relevant to the course topic
+18172,industry-standard tools for the field
+18183,best-practice techniques relevant to the course
+18191,practical challenges common in the field
+18204,domain-specific data types
+18213,standard file formats for the domain
+18221,domain-specific metrics
+18234,common frameworks for the field
+18244,identify scope and requirements
+18251,relevant standards or protocols
+18262,FALSE
+18271,TRUE
+18282,FALSE
+18292,FALSE
+18302,FALSE
+18314,The primary purpose is write and maintain software code
+18323,Figma
+18332,user testing and prototyping
+18341,balancing aesthetics with usability
+18354,domain-specific data types
+18363,standard file formats for the domain
+18373,domain-specific metrics
+18384,common frameworks for the field
+18392,define user needs and wireframes
+18401,relevant standards or protocols
+18411,TRUE
+18421,TRUE
+18432,FALSE
+18442,FALSE
+18452,FALSE
+18463,The primary purpose is teach practical skills relevant to the course topic
+18474,industry-standard tools for the field
+18482,best-practice techniques relevant to the course
+18494,practical challenges common in the field
+18501,domain-specific data types
+18512,standard file formats for the domain
+18521,domain-specific metrics
+18533,common frameworks for the field
+18544,identify scope and requirements
+18552,relevant standards or protocols
+18562,FALSE
+18572,FALSE
+18582,FALSE
+18592,FALSE
+18602,FALSE
+18612,The primary purpose is connect and control hardware devices
+18622,industry-standard tools for the field
+18631,best-practice techniques relevant to the course
+18643,practical challenges common in the field
+18654,domain-specific data types
+18662,standard file formats for the domain
+18673,domain-specific metrics
+18683,common frameworks for the field
+18693,identify scope and requirements
+18702,relevant standards or protocols
+18712,FALSE
+18722,FALSE
+18732,FALSE
+18742,FALSE
+18752,FALSE
+18764,The primary purpose is connect and control hardware devices
+18774,industry-standard tools for the field
+18782,best-practice techniques relevant to the course
+18791,practical challenges common in the field
+18803,domain-specific data types
+18812,standard file formats for the domain
+18822,domain-specific metrics
+18833,common frameworks for the field
+18844,identify scope and requirements
+18853,relevant standards or protocols
+18862,FALSE
+18872,FALSE
+18882,FALSE
+18892,FALSE
+18902,FALSE
+18913,The primary purpose is connect and control hardware devices
+18921,industry-standard tools for the field
+18932,best-practice techniques relevant to the course
+18942,practical challenges common in the field
+18952,domain-specific data types
+18961,standard file formats for the domain
+18972,domain-specific metrics
+18981,common frameworks for the field
+18992,identify scope and requirements
+19003,relevant standards or protocols
+19012,FALSE
+19022,FALSE
+19032,FALSE
+19042,FALSE
+19052,FALSE
+19062,The primary purpose is teach practical skills relevant to the course topic
+19071,industry-standard tools for the field
+19082,best-practice techniques relevant to the course
+19092,practical challenges common in the field
+19103,domain-specific data types
+19111,standard file formats for the domain
+19122,domain-specific metrics
+19132,common frameworks for the field
+19141,identify scope and requirements
+19152,relevant standards or protocols
+19162,FALSE
+19172,FALSE
+19182,FALSE
+19192,FALSE
+19202,FALSE
+19213,The primary purpose is teach practical skills relevant to the course topic
+19223,industry-standard tools for the field
+19232,best-practice techniques relevant to the course
+19241,practical challenges common in the field
+19252,domain-specific data types
+19264,standard file formats for the domain
+19271,domain-specific metrics
+19281,common frameworks for the field
+19294,identify scope and requirements
+19302,relevant standards or protocols
+19312,FALSE
+19322,FALSE
+19332,FALSE
+19342,FALSE
+19352,FALSE
+19363,The primary purpose is teach practical skills relevant to the course topic
+19373,industry-standard tools for the field
+19382,best-practice techniques relevant to the course
+19393,practical challenges common in the field
+19401,domain-specific data types
+19411,standard file formats for the domain
+19422,domain-specific metrics
+19434,common frameworks for the field
+19444,identify scope and requirements
+19452,relevant standards or protocols
+19462,FALSE
+19472,FALSE
+19482,FALSE
+19492,FALSE
+19502,FALSE
+19512,The primary purpose is teach practical skills relevant to the course topic
+19522,industry-standard tools for the field
+19533,best-practice techniques relevant to the course
+19542,practical challenges common in the field
+19552,domain-specific data types
+19562,standard file formats for the domain
+19572,domain-specific metrics
+19581,common frameworks for the field
+19591,identify scope and requirements
+19604,relevant standards or protocols
+19612,FALSE
+19622,FALSE
+19632,FALSE
+19642,FALSE
+19652,FALSE
+19664,The primary purpose is store and process large-scale datasets
+19672,industry-standard tools for the field
+19681,data cleaning and normalization
+19693,overfitting or poor data quality
+19702,tabular data
+19714,CSV or SQL dump
+19722,domain-specific metrics
+19734,common frameworks for the field
+19743,collect and clean relevant data
+19753,relevant standards or protocols
+19762,FALSE
+19772,FALSE
+19781,TRUE
+19792,FALSE
+19802,FALSE
+19812,The primary purpose is write and maintain software code
+19821,industry-standard tools for the field
+19832,best-practice techniques relevant to the course
+19843,practical challenges common in the field
+19851,domain-specific data types
+19862,standard file formats for the domain
+19871,domain-specific metrics
+19882,common frameworks for the field
+19892,identify scope and requirements
+19904,relevant standards or protocols
+19912,FALSE
+19921,TRUE
+19932,FALSE
+19942,FALSE
+19952,FALSE
+19962,The primary purpose is write and maintain software code
+19974,industry-standard tools for the field
+19984,best-practice techniques relevant to the course
+19992,practical challenges common in the field
+20003,domain-specific data types
+20011,standard file formats for the domain
+20022,domain-specific metrics
+20033,common frameworks for the field
+20044,identify scope and requirements
+20051,relevant standards or protocols
+20062,FALSE
+20071,TRUE
+20082,FALSE
+20092,FALSE
+20102,FALSE
+20112,The primary purpose is teach practical skills relevant to the course topic
+20123,industry-standard tools for the field
+20134,best-practice techniques relevant to the course
+20141,practical challenges common in the field
+20154,domain-specific data types
+20164,standard file formats for the domain
+20174,domain-specific metrics
+20182,common frameworks for the field
+20192,identify scope and requirements
+20203,relevant standards or protocols
+20212,FALSE
+20222,FALSE
+20232,FALSE
+20242,FALSE
+20252,FALSE
+20262,The primary purpose is connect and control hardware devices
+20274,industry-standard tools for the field
+20281,best-practice techniques relevant to the course
+20294,practical challenges common in the field
+20304,domain-specific data types
+20313,standard file formats for the domain
+20322,domain-specific metrics
+20334,common frameworks for the field
+20344,identify scope and requirements
+20353,relevant standards or protocols
+20362,FALSE
+20372,FALSE
+20382,FALSE
+20392,FALSE
+20402,FALSE
+20413,The primary purpose is teach practical skills relevant to the course topic
+20423,industry-standard tools for the field
+20432,best-practice techniques relevant to the course
+20444,practical challenges common in the field
+20454,domain-specific data types
+20463,standard file formats for the domain
+20473,domain-specific metrics
+20483,common frameworks for the field
+20493,identify scope and requirements
+20501,relevant standards or protocols
+20512,FALSE
+20521,TRUE
+20532,FALSE
+20542,FALSE
+20552,FALSE
+20564,The primary purpose is teach practical skills relevant to the course topic
+20572,industry-standard tools for the field
+20584,best-practice techniques relevant to the course
+20592,practical challenges common in the field
+20603,domain-specific data types
+20612,standard file formats for the domain
+20622,domain-specific metrics
+20634,common frameworks for the field
+20642,identify scope and requirements
+20653,relevant standards or protocols
+20662,FALSE
+20671,TRUE
+20682,FALSE
+20692,FALSE
+20702,FALSE
+20711,The primary purpose is teach practical skills relevant to the course topic
+20724,industry-standard tools for the field
+20734,best-practice techniques relevant to the course
+20743,practical challenges common in the field
+20751,domain-specific data types
+20761,standard file formats for the domain
+20773,domain-specific metrics
+20783,common frameworks for the field
+20791,identify scope and requirements
+20802,relevant standards or protocols
+20812,FALSE
+20822,FALSE
+20832,FALSE
+20842,FALSE
+20852,FALSE
+20864,The primary purpose is create user-centered visual designs
+20872,Figma
+20881,user testing and prototyping
+20891,balancing aesthetics with usability
+20902,domain-specific data types
+20911,standard file formats for the domain
+20924,domain-specific metrics
+20933,common frameworks for the field
+20944,define user needs and wireframes
+20953,relevant standards or protocols
+20961,TRUE
+20972,FALSE
+20982,FALSE
+20992,FALSE
+21002,FALSE
+21012,The primary purpose is protect and manage network communications
+21021,Wireshark or Nmap
+21032,best-practice techniques relevant to the course
+21043,keeping systems updated and secure
+21051,packet and traffic logs
+21061,standard file formats for the domain
+21074,domain-specific metrics
+21084,common frameworks for the field
+21092,identify scope and requirements
+21103,HTTPS or TLS
+21112,FALSE
+21122,FALSE
+21132,FALSE
+21142,FALSE
+21151,TRUE
+21164,The primary purpose is protect and manage network communications
+21172,industry-standard tools for the field
+21182,best-practice techniques relevant to the course
+21193,practical challenges common in the field
+21202,domain-specific data types
+21213,standard file formats for the domain
+21224,domain-specific metrics
+21232,common frameworks for the field
+21243,identify scope and requirements
+21254,relevant standards or protocols
+21262,FALSE
+21272,FALSE
+21282,FALSE
+21292,FALSE
+21302,FALSE
+21311,The primary purpose is protect and manage network communications
+21323,Wireshark or Nmap
+21333,best-practice techniques relevant to the course
+21342,practical challenges common in the field
+21351,domain-specific data types
+21363,standard file formats for the domain
+21374,domain-specific metrics
+21384,common frameworks for the field
+21394,identify scope and requirements
+21404,relevant standards or protocols
+21412,FALSE
+21422,FALSE
+21432,FALSE
+21442,FALSE
+21451,TRUE
+21462,The primary purpose is protect and manage network communications
+21472,industry-standard tools for the field
+21481,best-practice techniques relevant to the course
+21491,practical challenges common in the field
+21501,domain-specific data types
+21511,standard file formats for the domain
+21523,domain-specific metrics
+21533,common frameworks for the field
+21544,identify scope and requirements
+21553,relevant standards or protocols
+21562,FALSE
+21572,FALSE
+21582,FALSE
+21592,FALSE
+21601,TRUE
+21613,The primary purpose is teach practical skills relevant to the course topic
+21621,industry-standard tools for the field
+21634,best-practice techniques relevant to the course
+21644,practical challenges common in the field
+21652,domain-specific data types
+21661,standard file formats for the domain
+21672,domain-specific metrics
+21684,common frameworks for the field
+21691,identify scope and requirements
+21703,relevant standards or protocols
+21712,FALSE
+21722,FALSE
+21732,FALSE
+21742,FALSE
+21752,FALSE
+21762,The primary purpose is teach practical skills relevant to the course topic
+21774,industry-standard tools for the field
+21783,best-practice techniques relevant to the course
+21792,practical challenges common in the field
+21802,domain-specific data types
+21813,standard file formats for the domain
+21823,domain-specific metrics
+21834,common frameworks for the field
+21841,identify scope and requirements
+21854,relevant standards or protocols
+21862,FALSE
+21872,FALSE
+21882,FALSE
+21891,TRUE
+21902,FALSE
+21914,The primary purpose is teach practical skills relevant to the course topic
+21921,industry-standard tools for the field
+21933,best-practice techniques relevant to the course
+21941,practical challenges common in the field
+21951,domain-specific data types
+21962,standard file formats for the domain
+21973,domain-specific metrics
+21982,common frameworks for the field
+21993,identify scope and requirements
+22003,relevant standards or protocols
+22012,FALSE
+22022,FALSE
+22032,FALSE
+22042,FALSE
+22052,FALSE
+22064,The primary purpose is teach practical skills relevant to the course topic
+22073,industry-standard tools for the field
+22084,best-practice techniques relevant to the course
+22092,practical challenges common in the field
+22102,domain-specific data types
+22113,standard file formats for the domain
+22122,domain-specific metrics
+22131,Node
+22143,identify scope and requirements
+22153,HTTPS or TLS
+22162,FALSE
+22172,FALSE
+22182,FALSE
+22192,FALSE
+22202,FALSE
+22211,The primary purpose is teach practical skills relevant to the course topic
+22221,industry-standard tools for the field
+22231,best-practice techniques relevant to the course
+22244,practical challenges common in the field
+22252,domain-specific data types
+22261,standard file formats for the domain
+22273,domain-specific metrics
+22282,common frameworks for the field
+22292,identify scope and requirements
+22302,3GPP standards
+22312,FALSE
+22322,FALSE
+22332,FALSE
+22342,FALSE
+22352,FALSE
+22364,The primary purpose is protect and manage network communications
+22374,Wireshark or Nmap
+22381,best-practice techniques relevant to the course
+22393,keeping systems updated and secure
+22403,packet and traffic logs
+22413,standard file formats for the domain
+22421,domain-specific metrics
+22431,common frameworks for the field
+22441,identify scope and requirements
+22454,HTTPS or TLS
+22462,FALSE
+22472,FALSE
+22482,FALSE
+22492,FALSE
+22501,TRUE
+22512,The primary purpose is protect and manage network communications
+22523,industry-standard tools for the field
+22531,best-practice techniques relevant to the course
+22544,practical challenges common in the field
+22551,packet and traffic logs
+22562,standard file formats for the domain
+22572,domain-specific metrics
+22584,common frameworks for the field
+22592,identify scope and requirements
+22601,3GPP standards
+22612,FALSE
+22622,FALSE
+22632,FALSE
+22642,FALSE
+22652,FALSE
+22662,The primary purpose is teach practical skills relevant to the course topic
+22671,industry-standard tools for the field
+22684,best-practice techniques relevant to the course
+22692,practical challenges common in the field
+22703,domain-specific data types
+22711,standard file formats for the domain
+22721,domain-specific metrics
+22732,common frameworks for the field
+22743,identify scope and requirements
+22752,relevant standards or protocols
+22762,FALSE
+22772,FALSE
+22782,FALSE
+22792,FALSE
+22802,FALSE
+22812,The primary purpose is create user-centered visual designs
+22823,Figma
+22832,user testing and prototyping
+22844,balancing aesthetics with usability
+22852,domain-specific data types
+22863,standard file formats for the domain
+22871,domain-specific metrics
+22884,common frameworks for the field
+22893,define user needs and wireframes
+22904,relevant standards or protocols
+22911,TRUE
+22922,FALSE
+22932,FALSE
+22942,FALSE
+22952,FALSE
+22963,The primary purpose is teach practical skills relevant to the course topic
+22971,industry-standard tools for the field
+22982,best-practice techniques relevant to the course
+22991,practical challenges common in the field
+23004,domain-specific data types
+23012,standard file formats for the domain
+23022,domain-specific metrics
+23032,common frameworks for the field
+23041,identify scope and requirements
+23051,relevant standards or protocols
+23062,FALSE
+23072,FALSE
+23082,FALSE
+23092,FALSE
+23102,FALSE
+23114,The primary purpose is create user-centered visual designs
+23123,industry-standard tools for the field
+23134,best-practice techniques relevant to the course
+23141,practical challenges common in the field
+23152,domain-specific data types
+23163,standard file formats for the domain
+23173,domain-specific metrics
+23184,common frameworks for the field
+23193,identify scope and requirements
+23203,relevant standards or protocols
+23211,TRUE
+23222,FALSE
+23232,FALSE
+23242,FALSE
+23252,FALSE
+23263,The primary purpose is create user-centered visual designs
+23274,Figma
+23281,user testing and prototyping
+23294,practical challenges common in the field
+23304,domain-specific data types
+23312,standard file formats for the domain
+23321,domain-specific metrics
+23331,common frameworks for the field
+23342,identify scope and requirements
+23351,relevant standards or protocols
+23361,TRUE
+23372,FALSE
+23382,FALSE
+23392,FALSE
+23402,FALSE
+23411,The primary purpose is teach practical skills relevant to the course topic
+23422,industry-standard tools for the field
+23431,best-practice techniques relevant to the course
+23444,practical challenges common in the field
+23452,domain-specific data types
+23463,standard file formats for the domain
+23474,domain-specific metrics
+23482,common frameworks for the field
+23494,identify scope and requirements
+23502,relevant standards or protocols
+23512,FALSE
+23522,FALSE
+23532,FALSE
+23542,FALSE
+23552,FALSE
+23563,The primary purpose is create user-centered visual designs
+23572,Figma
+23583,user testing and prototyping
+23592,balancing aesthetics with usability
+23601,domain-specific data types
+23612,standard file formats for the domain
+23623,domain-specific metrics
+23632,common frameworks for the field
+23643,define user needs and wireframes
+23652,relevant standards or protocols
+23661,TRUE
+23672,FALSE
+23682,FALSE
+23692,FALSE
+23702,FALSE
+23713,The primary purpose is protect and manage network communications
+23721,Wireshark or Nmap
+23734,best-practice techniques relevant to the course
+23744,keeping systems updated and secure
+23754,packet and traffic logs
+23761,standard file formats for the domain
+23774,domain-specific metrics
+23781,common frameworks for the field
+23793,identify scope and requirements
+23804,HTTPS or TLS
+23812,FALSE
+23822,FALSE
+23832,FALSE
+23842,FALSE
+23851,TRUE
+23863,The primary purpose is teach practical skills relevant to the course topic
+23872,industry-standard tools for the field
+23884,best-practice techniques relevant to the course
+23893,practical challenges common in the field
+23902,domain-specific data types
+23913,standard file formats for the domain
+23922,domain-specific metrics
+23931,common frameworks for the field
+23944,identify scope and requirements
+23951,relevant standards or protocols
+23962,FALSE
+23972,FALSE
+23982,FALSE
+23992,FALSE
+24002,FALSE
+24014,The primary purpose is store and process large-scale datasets
+24021,industry-standard tools for the field
+24034,data cleaning and normalization
+24043,practical challenges common in the field
+24053,domain-specific data types
+24064,standard file formats for the domain
+24074,domain-specific metrics
+24081,common frameworks for the field
+24093,identify scope and requirements
+24103,relevant standards or protocols
+24112,FALSE
+24122,FALSE
+24131,TRUE
+24141,TRUE
+24152,FALSE
+24164,The primary purpose is store and process large-scale datasets
+24173,SQL engines or Apache Spark
+24182,best-practice techniques relevant to the course
+24194,practical challenges common in the field
+24202,tabular data
+24213,CSV or SQL dump
+24224,domain-specific metrics
+24233,common frameworks for the field
+24242,identify scope and requirements
+24251,relevant standards or protocols
+24262,FALSE
+24272,FALSE
+24282,FALSE
+24292,FALSE
+24302,FALSE
+24313,The primary purpose is store and process large-scale datasets
+24323,SQL engines or Apache Spark
+24334,data cleaning and normalization
+24341,overfitting or poor data quality
+24352,tabular data
+24362,CSV or SQL dump
+24373,domain-specific metrics
+24382,common frameworks for the field
+24393,collect and clean relevant data
+24401,relevant standards or protocols
+24412,FALSE
+24422,FALSE
+24431,TRUE
+24442,FALSE
+24452,FALSE
+24463,The primary purpose is store and process large-scale datasets
+24474,SQL engines or Apache Spark
+24481,best-practice techniques relevant to the course
+24494,practical challenges common in the field
+24501,domain-specific data types
+24514,standard file formats for the domain
+24521,domain-specific metrics
+24534,common frameworks for the field
+24543,identify scope and requirements
+24553,relevant standards or protocols
+24562,FALSE
+24572,FALSE
+24581,TRUE
+24592,FALSE
+24602,FALSE

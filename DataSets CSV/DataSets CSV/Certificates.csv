@@ -1,0 +1,208 @@
+Certificate_ID,Certificate_Course,Certificate_Source
+1,AWS Certified Cloud Practitioner,AWS
+2,2D Game Art for Beginners,Udemy
+3,2D Graphics with Adobe Illustrator,Pluralsight
+4,Adobe Illustrator CC Masterclass,Udemy
+5,Adobe Illustrator Essential Training,LinkedIn Learning
+6,AI Programming with Python,Udacity
+7,AI Programming with Python Nanodegree,Udacity
+8,Automate the Boring Stuff with Python,Udemy
+9,Automation with Python,Udemy
+10,AWS Certified Cloud Practitioner,Coursera
+11,AWS Certified Data Analytics Special,AWS
+12,AWS Certified DevOps Engineer,Udemy
+13,AWS Certified DevOps Engineer Profession,AWS
+14,AWS Certified Machine Learning  Special,AWS
+15,AWS Cloud Practitioner Essentials,Pluralsight
+16,Become a Data Analyst Learning Path,LinkedIn Learning
+17,Become a Project Manager Learning Path,LinkedIn Learning
+18,Become a Web Developer Learning Path,LinkedIn Learning
+19,Become an AI Engineer Learning Path,LinkedIn Learning
+20,Building Web Applications with React,Pluralsight
+21,Cloud Computing Foundations Learning Path,LinkedIn Learning
+22,CompTIA Security+ (SY0-601) Cert Prep,LinkedIn Learning
+23,CompTIA Security+ Certification Prep,Udemy
+24,CS50's Web Programming with Python and JavaScript,edX (Harvard)
+25,Cybersecurity Fundamentals,Pluralsight
+26,Data Analyst Nanodegree,Udacity
+27,Data Analyst with Python Track,DataCamp
+28,Data Engineer with Python,DataCamp
+29,Data Engineering on Google Cloud,Google
+30,Data Fluency: Exploring and Describing Data,LinkedIn Learning
+31,Data Science Essentials,edX (Microsoft)
+32,Data Science Foundations,Pluralsight
+33,Data Scientist Nanodegree,Udacity
+34,Data Scientist with Python Track,DataCamp
+35,Deep Learning Specialization,Coursera
+36,DevOps Engineer Nanodegree,Udacity
+37,DevOps Engineer Nanodegree,Udacity
+38,DevOps Foundations,edX
+39,DevOps Foundations,Pluralsight
+40,DevOps on AWS Specialization,Coursera
+41,Ethical Hacker Nanodegree,Udacity
+42,Front-End Web Developer Nanodegree,Udacity
+43,Full Stack Web Developer Nanodegree,Udacity
+44,Google Cloud Data Engineering,Coursera
+45,Google Cloud Digital Leader,edX
+46,Google Cloud Digital Leader,Google
+47,Google Cybersecurity Professional Certificate,Coursera
+48,Google Cybersecurity Professional Certificate,Google
+49,Google Data Analytics Professional Certificate,Coursera
+50,Google Data Analytics Professional Certificate,Google
+51,Google IT Automation with Python Professional ,Coursera
+52,Google IT Support Professional Certificate,Google
+53,Google UX Design Professional Certificate,Google
+54,Graphic Design Masterclass,Coursera
+55,Graphic Design Specialization,Coursera (CalArts)
+56,"HTML, CSS, and JavaScript for Web Developers",Coursera
+57,IBM AI Engineering Professional Certificate,IBM
+58,IBM Cybersecurity Analyst Professional Certificate,IBM
+59,IBM Data Analyst Professional Certificate,IBM
+60,IBM Data Science Professional Certificate,Coursera
+61,IBM Data Science Professional Certificate,IBM
+62,IBM Full Stack Cloud Developer Professional ,IBM
+63,IBM Machine Learning Professional Certificate,IBM
+64,Introduction to AI with Python,edX (Harvard)
+65,Introduction to Cybersecurity,Coursera
+66,Introduction to Cybersecurity,edX (Cisco)
+67,Introduction to DevOps and Site Engineering,edX (Google)
+68,Kubernetes Fundamentals,Pluralsight
+69,Machine Learning by Andrew Ng,Coursera
+70,Machine Learning by Stanford University,Coursera
+71,Machine Learning Crash Course,LinkedIn Learning
+72,Machine Learning Engineer Nanodegree,Udacity
+73,Machine Learning Fundamentals,Pluralsight
+74,Meta Front-End Developer Professional ,Coursera
+75,Meta Front-End Developer Professional Certificate,Coursera
+76,Microsoft Azure Data Engineer Associate,Microsoft
+77,Microsoft Azure Fundamentals AZ-900,Udemy
+78,Microsoft Certified: AI Engineer Associate,Microsoft
+79,Microsoft Certified: Azure Administrator Associate,Microsoft
+80,Microsoft Certified: Azure Fundamentals,Microsoft
+81,Microsoft Certified: Power BI Data Analyst,Microsoft
+82,Microsoft Power BI Data Analyst Associate,Microsoft
+83,Mobile App Development with Flutter,Udemy
+84,Python for Data Science and Machine Learning ,Udemy
+85,Python for Everybody,Coursera
+86,React - The Complete Guide ,Udemy
+87,Robotic Process Automation Developer,UiPath
+88,The Complete Web Developer Bootcamp,Udemy
+89,User Experience (UX) Design Professional ,Coursera (Google)
+90,AWS Certified Solutions Architect  Associate,AWS
+91,AWS Certified SysOps AdministratorAssociate,AWS
+92,AWS Certified Database  Specialty,AWS
+93,Google Cloud Professional Cloud Architect,Google / Coursera
+94,Google Cloud Professional Data Engineer,Google / Coursera
+95,Google Cloud Professional Cloud DevOps Engineer,Google / Coursera
+96,Google Cloud Professional Machine Learning Engineer,Google / Coursera
+97,Google Cloud Professional Cloud Security Engineer,Google / Coursera
+98,Microsoft Certified: Azure Solutions Architect Expert,Microsoft
+99,Microsoft Certified: Azure DevOps Engineer Expert,Microsoft
+100,Microsoft Certified: Azure Security Engineer Associate,Microsoft
+101,Certified Kubernetes Administrator (CKA),The Linux Foundation / CNCF
+102,Certified Kubernetes Application Developer (CKAD),The Linux Foundation / CNCF
+103,Certified Kubernetes Security Specialist (CKS),The Linux Foundation / CNCF
+104,HashiCorp Certified: Terraform Associate,HashiCorp
+105,Red Hat Certified System Administrator (RHCSA),Red Hat
+106,Red Hat Certified Engineer (RHCE),Red Hat
+107,Cisco Certified Network Associate (CCNA),Cisco
+108,Cisco Certified Network Professional (CCNP) Enterprise,Cisco
+109,Cisco Certified DevNet Associate,Cisco
+110,CompTIA A+,CompTIA
+111,CompTIA Network+,CompTIA
+112,Project Management Professional (PMP),PMI
+113,Certified ScrumMaster (CSM),Scrum Alliance
+114,SAFe Agilist (SA),Scaled Agile
+115,ITIL 4 Foundation,AXELOS / PeopleCert
+116,Certified Information Systems Security Professional (CISSP),ISC2
+117,Certified Information Security Manager (CISM),ISACA
+118,Certified Information Systems Auditor (CISA),ISACA
+119,Oracle Certified Professional: Java SE Developer,Oracle
+120,Oracle Database 12c Administrator Certified Professional,Oracle
+121,VMware Certified Professional Data Center Virtualization ,VMware
+122,Tableau Desktop Specialist,Tableau
+123,Tableau Certified Data Analyst,Tableau
+124,SAS Certified Base Programmer,SAS
+125,SAS Certified Advanced Programmer,SAS
+126,TensorFlow Developer Certificate,TensorFlow / Google
+127,Salesforce Certified Administrator,Salesforce
+128,Salesforce Platform Developer I,Salesforce
+129,Certified Ethical Hacker (CEH),EC-Council
+130,CISCO CyberOps Associate,Cisco
+131,CISCO Certified Security Professional (CCSP),Cisco
+132,Certified Cloud Security Professional (CCSP),ISC2
+133,GIAC Security Essentials (GSEC),GIAC
+134,GIAC Certified Incident Handler (GCIH),GIAC
+135,Certified Blockchain Professional,Blockchain Council
+136,Hyperledger Certified Service Provider (HCSP),Linux Foundation
+137,"Oracle Certified Professional, MySQL 5.7 Database Administrator",Oracle
+138,MongoDB Certified Developer Associate,MongoDB
+139,MongoDB Certified DBA,MongoDB
+140,Google Professional Cloud Network Engineer,Google / Coursera
+141,Microsoft Certified: Power Platform App Maker Associate,Microsoft
+142,Microsoft Certified: Power Platform Functional Consultant Associate,Microsoft
+143,Adobe Certified Professional: Photoshop,Adobe
+144,Adobe Certified Professional: Premiere Pro,Adobe
+145,Certified Data Professional (CDP),ICC
+146,Cloudera Certified Associate (CCA) Data Analyst,Cloudera
+147,Cloudera Certified Professional (CCP) Data Engineer,Cloudera
+148,Databricks Certified Associate Developer for Apache Spark,Databricks
+149,Databricks Certified Professional Data Engineer,Databricks
+150,Cisco Certified Wireless Specialist (CCW),Cisco
+151,AWS Certified Security Specialty,AWS
+152,Microsoft Certified: Azure AI Engineer Associate,Microsoft
+153,Microsoft Certified: Power BI Data Analyst Associate (exam DA-100),Microsoft
+154,Google IT Support Professional Certificate,Google / Coursera
+155,Cisco Certified Design Professional (CCDP),Cisco
+156,Certified in Risk and Information Systems Control (CRISC),ISACA
+157,Puppet Certified Professional,Puppet
+158,Chef Certification,Progress / Chef
+159,Splunk Core Certified User,Splunk
+160,Splunk Certified Power User,Splunk
+161,Splunk Certified Admin,Splunk
+162,Elastic Certified Engineer,Elastic
+163,Hadoop Developer Certification,Various / Vendor Neutral
+164,Hortonworks Certified Associate (HCA),Hortonworks
+165,Google Professional Cloud Developer,Google / Coursera
+166,Microsoft Certified: Dynamics 365 Fundamentals,Microsoft
+167,Microsoft Certified: Dynamics 365 Finance and Operations Apps Developer,Microsoft
+168,Certified Mobile Application Developer (CMAD),Various
+169,Flutter Certified Application Developer,Google / Flutter
+170,Apple Certified iOS Developer,Apple / Various
+171,Android Associate Developer Certification,Google
+172,DeepLearning.AI TensorFlow Developer Professional Certificate,DeepLearning.AI / Coursera
+173,IBM Certified Solution Architect - Cloud Pak for Applications,IBM
+174,IBM Certified Data Engineer,IBM
+175,IBM Certified Application Developer - Watson,IBM
+176,Certified Big Data Professional (CBDP),IABAC
+177,Neo4j Certified Professional,Neo4j
+178,Unity Certified Developer,Unity
+179,Unreal Authorized Instructor Certification,Epic Games
+180,Google Analytics Individual Qualification (GAIQ),Google
+181,HubSpot Content Marketing Certification,HubSpot
+182,HubSpot Inbound Certification,HubSpot
+183,PRINCE2 Foundation,AXELOS / PeopleCert
+184,PRINCE2 Practitioner,AXELOS / PeopleCert
+185,Certified Automation Professional (CAP),ISA
+186,Zabbix Certified Specialist,Zabbix
+187,PMP Agile Certified Practitioner (PMI-ACP),PMI
+188,Certified Data Management Professional (CDMP),DAMA
+189,Azure IoT Developer Specialty,Microsoft
+190,AWS Certified Alexa Skill BuilderSpecialty,AWS
+191,Google Associate Android Developer,Google
+192,Cisco Meraki Solutions Specialist,Cisco
+193,Fortinet Network Security Expert (NSE) Level 4,Fortinet
+194,Fortinet Network Security Expert (NSE) Level 7,Fortinet
+195,Cisco Cybersecurity Specialist,Cisco
+196,Kali Linux Certified Professional,Offensive Security / Kali
+197,Offensive Security Certified Professional (OSCP),Offensive Security
+198,Offensive Security Certified Expert (OSCE),Offensive Security
+199,Blockchain Developer Nanodegree,Udacity
+200,AWS Certified Machine Learning Specialty (alternate),AWS
+201,Google Cloud Professional Collaboration Engineer,Google / Coursera
+202,Microsoft Certified: Enterprise Administrator Expert (Microsoft 365),Microsoft
+203,Microsoft 365 Certified: Modern Desktop Administrator Associate,Microsoft
+204,Adobe Certified Expert: Adobe XD,Adobe
+205,Certified Usability Analyst (CUA),Human Factors International (HFI)
+206,Lean Six Sigma Black Belt,"Various (IASSC, ASQ)"
+207,Professional Scrum Master I (PSM I),Scrum.org

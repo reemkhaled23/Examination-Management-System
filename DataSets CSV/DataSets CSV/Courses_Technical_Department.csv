@@ -1,0 +1,165 @@
+Course_ID,Course_Name,Hours
+C001,Business Process Modeling,16
+C002,Requirements Gathering,28
+C003,Data-Driven Decision Making,21
+C004,Agile Project Management,16
+C005,Machine Learning,26
+C006,Deep Learning,27
+C007,Neural Networks,23
+C008,AI Model Deployment,33
+C009,Video Editing Basics,12
+C010,Motion Graphics,25
+C011,Audio Mixing,13
+C012,Color Grading,28
+C013,Network Security,13
+C014,Ethical Hacking,32
+C015,Incident Response,26
+C016,Security Fundamentals,25
+C017,Python for Data Analysis,18
+C018,Pandas and NumPy,30
+C019,Data Cleaning,29
+C020,Exploratory Data Analysis,23
+C021,Power BI,26
+C022,Tableau,32
+C023,Data Storytelling,28
+C024,Dashboard Design,30
+C025,CI/CD Pipelines,17
+C026,Docker Basics,37
+C027,Kubernetes Intro,37
+C028,Version Control with Git,16
+C029,SEO Basics,13
+C030,Google Ads,35
+C031,Social Media Strategy,38
+C032,Content Marketing,28
+C033,C Programming,24
+C034,Microcontroller Basics,20
+C035,RTOS Fundamentals,31
+C036,Hardware Interfacing,14
+C037,HTML/CSS,32
+C038,JavaScript,39
+C039,React Native,27
+C040,Flutter Basics,24
+C041,MongoDB,36
+C042,Express.js,15
+C043,React.js,39
+C044,Node.js,36
+C045,Unity Basics,20
+C046,Game Physics,19
+C047,Level Design,19
+C048,C# Scripting,18
+C049,PLC Programming,21
+C050,SCADA Systems,32
+C051,Industrial Sensors,34
+C052,Control Systems,14
+C053,Linux Administration,16
+C054,Windows Server,18
+C055,Shell Scripting,38
+C056,System Monitoring,26
+C057,Programming Basics,17
+C058,OOP Concepts,16
+C059,Version Control,18
+C060,Debugging Techniques,18
+C061,After Effects,21
+C062,Animation Principles,19
+C063,Visual Effects,33
+C064,Graphic Design,36
+C065,Python Scripting,12
+C066,CI/CD Basics,29
+C067,Docker,40
+C068,Automation Tools,36
+C069,Data Modeling,38
+C070,DAX Functions,28
+C071,Report Building,40
+C072,Power Query,24
+C073,Python Scripting,31
+C074,CI/CD Basics,39
+C075,Docker,12
+C076,Automation Tools,35
+C077,Content Strategy,14
+C078,Ad Campaigns,25
+C079,Analytics Tools,23
+C080,Community Engagement,18
+C081,Manual Testing,19
+C082,Automation Testing,12
+C083,Selenium,18
+C084,Bug Tracking,36
+C085,Wireframing,27
+C086,Prototyping,21
+C087,User Research,34
+C088,Figma,21
+C089,Medical Image Analysis,31
+C090,Predictive Analytics,19
+C091,AI Ethics,15
+C092,Data Privacy,23
+C093,Unity 3D,18
+C094,ARCore/ARKit,33
+C095,3D Modeling,12
+C096,Interaction Design,18
+C097,Supervised Learning,37
+C098,Unsupervised Learning,23
+C099,NLP Basics,28
+C100,AI Tools,27
+C101,Data Warehousing,33
+C102,ETL Tools,32
+C103,Power BI,20
+C104,Data Dashboards,28
+C105,Regression Models,31
+C106,Neural Networks,28
+C107,TensorFlow,34
+C108,Model Evaluation,40
+C109,Firewalls,31
+C110,Network Monitoring,34
+C111,Penetration Testing,37
+C112,Encryption,32
+C113,Big Data Tools,33
+C114,Machine Learning,17
+C115,Data Mining,20
+C116,Hadoop Ecosystem,16
+C117,Unity,13
+C118,3D Modeling,34
+C119,Level Design,21
+C120,Game Scripting,22
+C121,VHDL,26
+C122,Verilog,18
+C123,Logic Design,38
+C124,Chip Simulation,24
+C125,IoT Basics,38
+C126,Microcontrollers,22
+C127,Sensors and Actuators,34
+C128,Cloud Integration,39
+C129,SAP Basics,30
+C130,Business Processes,14
+C131,ERP Implementation,34
+C132,Data Management,30
+C133,Robot Programming,31
+C134,PLC Systems,31
+C135,SCADA,39
+C136,Sensors and Control,18
+C137,Android Studio,33
+C138,Swift Basics,16
+C139,App Deployment,15
+C140,UI Design,33
+C141,Network Setup,38
+C142,Routing & Switching,29
+C143,Firewall Config,37
+C144,VPN Setup,12
+C145,Test Cases,26
+C146,Automation Tools,37
+C147,QA Process,23
+C148,Selenium WebDriver,23
+C149,5G Basics,12
+C150,Network Protocols,20
+C151,Telecom Software,17
+C152,Signal Processing,13
+C153,Design Systems,16
+C154,High-Fidelity Prototypes,16
+C155,Usability Testing,21
+C156,Figma Advanced,33
+C157,RF Basics,38
+C158,Antenna Design,21
+C159,Wireless Networks,27
+C160,Signal Modulation,32
+C161,ETL Pipelines,24
+C162,SQL & NoSQL,31
+C163,Data Warehousing,12
+C164,Apache Spark,40
